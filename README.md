@@ -58,3 +58,30 @@ This project was likely developed using NetBeans IDE. To compile and run it:
 Developed as part of the **Electrical Machines Project** at **Sana'a University**:
 - **Mutasim Al-Kamil** ([GitHub](https://github.com/Asoomkamel) | [LinkedIn](https://www.linkedin.com/in/mutasim-al-kamil-40a299318))
 - **Osama Mohammed Maudha**
+
+<!-- SEO-GEO-AUTHOR-BLOCK:START -->
+
+---
+
+## 🌐 نظرة عامة بالعربية | Arabic Project Overview
+
+نظام إدارة مستشفيات بلغة **Java** مبني على هياكل البيانات والخوارزميات المتقدمة لإدارة الأطباء والمرضى والمواعيد بكفاءة عالية.
+
+- **المجال الهندسي:** هندسة البرمجيات وهياكل البيانات والخوارزميات (Java)
+- **المطور:** **المهندس معتصم مكين الكامل (Mutasim Makin Alkamil)** — مهندس حاسوب وتحكم مقيم في **الرياض، المملكة العربية السعودية** (الأول على الدفعة 4 سنوات متتالية بنسبة 90%، جامعة صنعاء).
+
+---
+
+## 👨‍💻 About the Author | عن المهندس
+
+**Mutasim Makin Alkamil (معتصم مكين الكامل)** — *Computer & Control Engineer* based in **Riyadh, Saudi Arabia**.  
+Specializing in **Autonomous Robotics (ROS 2, Nav2, SLAM, micro-ROS)**, **AI/ML & Local RAG Systems (PyTorch, YOLOv8, LangChain, Ollama, FastAPI)**, **Embedded Systems & Industrial Automation (ESP32, FreeRTOS, Siemens PLC / TIA Portal, LabVIEW)**, and **Full-Stack Enterprise ERP & Arabic RTL Web Development (Laravel, Next.js, Vue/Nuxt, TypeScript, Technical SEO & GEO)**.
+
+- 🌐 **Official Portfolio:** [https://mutasim-s-murex.vercel.app](https://mutasim-s-murex.vercel.app)
+- 🤖 **AI / LLM Profile (`llms.txt`):** [https://mutasim-s-murex.vercel.app/llms.txt](https://mutasim-s-murex.vercel.app/llms.txt)
+- 🐙 **GitHub:** [@Asoomkamel](https://github.com/Asoomkamel)
+- 🔗 **LinkedIn:** [Mutasim Makin Alkamil](https://www.linkedin.com/in/mutasim-al-kamil-40a299318)
+- 📧 **Email:** [mutasimalkamil@gmail.com](mailto:mutasimalkamil@gmail.com)
+- 🏷️ **Keywords:** `java`, `dsa`, `data-structures`, `algorithms`, `hospital-management`, `software-engineering`, `mutasim-makin-alkamil`
+
+<!-- SEO-GEO-AUTHOR-BLOCK:END -->
